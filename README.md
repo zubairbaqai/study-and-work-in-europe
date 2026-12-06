@@ -4,7 +4,7 @@
 **An open, practical handbook for international students: choosing a university, getting admitted, funding it, getting your visa, living there, and landing a job — for two of Europe's best destinations to study for free or near-free.**
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://github.com/zubairbaqai/study-and-work-in-europe/blob/main/LICENSE)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/zubairbaqai/study-and-work-in-europe/blob/main/CONTRIBUTING.md)
 
 Read it as a website: <https://zubairbaqai.github.io/study-and-work-in-europe/>
 
@@ -14,7 +14,7 @@ Germany and Italy are two of the few places where a strong degree can cost almos
 
 This handbook pulls the practical parts into one place: which universities to consider and how to apply, where the scholarships are, what living actually costs, how the student visa and post-study work routes function, and how to prepare the application documents that admissions committees and employers expect. Every figure links to an official source, because the numbers change and you should always confirm the current one.
 
-It's open. If something here is wrong or out of date, [open an issue or a pull request](CONTRIBUTING.md).
+It's open. If something here is wrong or out of date, [open an issue or a pull request](https://github.com/zubairbaqai/study-and-work-in-europe/blob/main/CONTRIBUTING.md).
 
 ---
 
@@ -88,7 +88,7 @@ Admissions committees, scholarship panels, and employers all read documents — 
 
 ## Contributing
 
-This handbook is better when people who've actually done it correct and extend it. You can fix a figure, add a university or scholarship, update a deadline, or add an honest resource. See [CONTRIBUTING.md](CONTRIBUTING.md). The one hard rule: claims should link a checkable source, and figures should be current.
+This handbook is better when people who've actually done it correct and extend it. You can fix a figure, add a university or scholarship, update a deadline, or add an honest resource. See [CONTRIBUTING.md](https://github.com/zubairbaqai/study-and-work-in-europe/blob/main/CONTRIBUTING.md). The one hard rule: claims should link a checkable source, and figures should be current.
 
 ## Disclaimer
 
