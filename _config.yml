@@ -23,3 +23,8 @@ titles_from_headings:
 exclude:
   - LICENSE
   - .gitignore
+defaults:
+  - scope:
+      path: "google540d76a8fcc5444f.html"
+    values:
+      sitemap: false
