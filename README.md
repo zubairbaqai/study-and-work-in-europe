@@ -1,15 +1,12 @@
 <!-- markdownlint-disable MD033 MD041 -->
-<div align="center">
-
 # Study & Work in Germany and Italy
 
 **An open, practical handbook for international students: choosing a university, getting admitted, funding it, getting your visa, living there, and landing a job — for two of Europe's best destinations to study for free or near-free.**
 
-[![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](LICENSE)
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://github.com/zubairbaqai/study-and-work-in-europe/blob/main/LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-![Maintained](https://img.shields.io/badge/maintained-yes-brightgreen.svg)
 
-</div>
+Read it as a website: <https://zubairbaqai.github.io/study-and-work-in-europe/>
 
 Germany and Italy are two of the few places where a strong degree can cost almost nothing in tuition, and where an international student has a real path to staying and working afterward. The information to make that happen is real, but it's scattered across government portals, university sites, expat forums, and a lot of outdated blog posts.
 
@@ -78,7 +75,7 @@ A starting orientation. The detail (and the sources) live in the linked files.
 
 ## Build your application documents
 
-Admissions committees, scholarship panels, and employers all read documents — and the format expected in Europe is not the one most international students arrive with. The [job-hunt section](job-hunt/) covers it in depth:
+Admissions committees, scholarship panels, and employers all read documents — and the format expected in Europe is not the one most international students arrive with. The [job-hunt section](job-hunt/README.md) covers it in depth:
 
 - **A resume that software can actually read.** Large employers screen with applicant tracking systems. [Build a free, ATS-checked resume with Prezumi](https://www.prezumi.com/templates/resumes), or test one you already have with the [free ATS checker](https://www.prezumi.com/tools/ats-resume-checker).
 - **A Europass CV when Europe expects it.** Italy and most scholarship applications want the EU standard format. The [free Europass converter](https://www.prezumi.com/tools/europass-converter) turns a resume you have into a Europass-styled CV.
@@ -97,4 +94,4 @@ This is community information, not legal or immigration advice. Visa rules, fees
 
 ## License
 
-[Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE). Use it, adapt it, share it — just credit this handbook. Maintained by the team at [Prezumi](https://www.prezumi.com).
+[Creative Commons Attribution 4.0 International (CC BY 4.0)](https://github.com/zubairbaqai/study-and-work-in-europe/blob/main/LICENSE). Use it, adapt it, share it — just credit this handbook. Maintained by the team at [Prezumi](https://www.prezumi.com).

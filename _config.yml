@@ -1,0 +1,25 @@
+# GitHub Pages site for the handbook: https://zubairbaqai.github.io/study-and-work-in-europe/
+title: Study & Work in Germany and Italy
+description: >-
+  An open, sourced handbook for international students: universities, admissions,
+  scholarships, student visas, living costs and finding a job in Germany and Italy.
+url: https://zubairbaqai.github.io
+baseurl: /study-and-work-in-europe
+lang: en
+theme: jekyll-theme-minimal
+show_downloads: false
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-relative-links
+  - jekyll-readme-index
+  - jekyll-titles-from-headings
+  - jekyll-optional-front-matter
+relative_links:
+  enabled: true
+  collections: false
+titles_from_headings:
+  strip_title: true
+exclude:
+  - LICENSE
+  - .gitignore
