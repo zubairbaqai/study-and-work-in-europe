@@ -34,7 +34,7 @@ Appointment waiting times at German missions can be long in some countries, so b
 
 The most common way to prove you can support yourself is a **blocked account** (Sperrkonto). You deposit a year's worth of basic living costs into a special account before you arrive, and once in Germany you can withdraw only a set maximum amount each month. This guarantees you have funds without being able to spend it all at once.
 
-As of 2024, the required amount was **around €11,904 for the year, which works out to roughly €992 per month**. This figure is reviewed and updated periodically (it tends to rise), so you must verify the **current** required amount before you open the account. Confirm it on the German Federal Foreign Office site (https://www.auswaertiges-amt.de) and on your destination embassy's page.
+As of December 2026, the required amount is **€11,904 for the year, which works out to €992 per month**. It has been at this level since the 2024/25 winter semester. This figure is reviewed and updated periodically (it tends to rise), so you must verify the **current** required amount before you open the account. Confirm it on the German Federal Foreign Office site (https://www.auswaertiges-amt.de) and on your destination embassy's page.
 
 Common providers that international students use to open a blocked account are **Fintiba** and **Expatrio**, among others. They are mentioned here neutrally as examples; compare their fees and terms yourself, and note that German banks and some others also offer blocked accounts. There is no single official provider.
 

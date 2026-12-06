@@ -15,7 +15,7 @@ How students can work during their studies, the working-student path, post-gradu
 
 ## Working while you study
 
-Non-EU students in Germany are allowed to work a limited amount alongside their studies without a separate work permit. As of 2024 the limit was **raised**, and students may work **140 full days or 280 half days per year**. Because this rule was recently changed, confirm the **current** allowance and the exact definitions before relying on it, on the official Make it in Germany portal (https://www.make-it-in-germany.com) and with your local immigration office.
+Non-EU students in Germany are allowed to work a limited amount alongside their studies without a separate work permit. Since March 2024 the limit is **140 full days or 280 half days per calendar year** (a working day of up to four hours counts as a half day), and it was unchanged as of December 2026. Student-assistant jobs at the university and compulsory internships do not count against it. Confirm the **current** allowance and the exact definitions before relying on it, on the official Make it in Germany portal (https://www.make-it-in-germany.com) and with your local immigration office.
 
 A few practical notes. Work during the semester is usually best kept part-time so it does not hurt your studies, and your residence permit's conditions still apply. Working **more** than the allowance generally requires approval from the immigration office and the employment agency. Working-student roles (see below) can have their own treatment of these limits, so ask the employer and the immigration office how a specific job counts.
 

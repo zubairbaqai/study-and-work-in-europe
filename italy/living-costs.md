@@ -13,7 +13,7 @@ A realistic look at what it costs to live as a student in Italy each month, brok
 
 ## The short version
 
-For a student, a realistic total of roughly **€700–€1,200 per month** covers most cases as of 2024/2025, but where you land in that range depends heavily on the city. Milan, Rome, and Bologna sit at the top; many southern cities sit well below it. This is a planning estimate, not a fixed figure, so verify current rents and prices for your specific city before you budget. The biggest single variable is rent, especially whether you get a place in subsidised student housing or rent privately.
+For a student, a realistic total of roughly **€700–€1,200 per month** covers most cases as a 2026 planning estimate, but where you land in that range depends heavily on the city. Milan, Rome, and Bologna sit at the top; many southern cities sit well below it. This is a planning estimate, not a fixed figure, so verify current rents and prices for your specific city before you budget. The biggest single variable is rent, especially whether you get a place in subsidised student housing or rent privately.
 
 ## Costs by category
 
@@ -44,7 +44,7 @@ If budget is your main concern, a southern city or a smaller university town str
 
 Non-EU students arrange health cover in one of two ways:
 
-- **Voluntary registration with the SSN** (Servizio Sanitario Nazionale, the national health service). This gives you access to a GP and the public system on the same basis as residents. Registration runs by **calendar year** (1 January to 31 December) and is paid as an annual lump sum. As of 2024/2025, the annual fee for voluntary SSN registration is **around €700 per year** (set by Law 213/2023, the 2024 budget law). Verify the current amount before you pay, since budget laws change it. ([Law 213/2023 overview, Mazzeschi](https://www.mazzeschi.it/annual-fee-for-non-eu-nationals-adhering-to-the-italian-national-health-service/); confirm via your local ASL.)
+- **Voluntary registration with the SSN** (Servizio Sanitario Nazionale, the national health service). This gives you access to a GP and the public system on the same basis as residents. Registration runs by **calendar year** (1 January to 31 December) and is paid as an annual lump sum. In 2026 the annual fee for voluntary SSN registration is **€700 per year** for students with no income beyond scholarships or public grants (set by Law 213/2023, the 2024 budget law); with other income it is calculated from that income. Verify the current amount before you pay, since budget laws change it. ([Law 213/2023 overview, Mazzeschi](https://www.mazzeschi.it/annual-fee-for-non-eu-nationals-adhering-to-the-italian-national-health-service/); confirm via your local ASL.)
 - **Private health insurance**, a policy that meets the visa requirement. This is often used for the visa and the first weeks before you can register with the SSN.
 
 Many students take private insurance to satisfy the visa, then switch to voluntary SSN registration after arrival because it is usually better value and gives full access to the public system. Check your university's welcome office, which walks students through the local process.

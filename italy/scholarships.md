@@ -63,7 +63,7 @@ These are decided in the admission process, so read each university's scholarshi
 
 ## A note on amounts
 
-Scholarship amounts, ISEE thresholds, and the SSN/health terms attached to government grants change every year and differ by region and program. As of 2024/2025 these schemes were all active, but do not quote a figure from memory in an application. Always read the current year's official call and confirm numbers on the source below before you rely on them.
+Scholarship amounts, ISEE thresholds, and the SSN/health terms attached to government grants change every year and differ by region and program. These schemes are renewed by a new call each year, so do not quote a figure from memory in an application. Always read the current year's official call and confirm numbers on the source below before you rely on them.
 
 ## Official sources
 

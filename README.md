@@ -8,6 +8,8 @@
 
 Read it as a website: <https://zubairbaqai.github.io/study-and-work-in-europe/>
 
+*Figures last reviewed: December 2026.*
+
 Germany and Italy are two of the few places where a strong degree can cost almost nothing in tuition, and where an international student has a real path to staying and working afterward. The information to make that happen is real, but it's scattered across government portals, university sites, expat forums, and a lot of outdated blog posts.
 
 This handbook pulls the practical parts into one place: which universities to consider and how to apply, where the scholarships are, what living actually costs, how the student visa and post-study work routes function, and how to prepare the application documents that admissions committees and employers expect. Every figure links to an official source, because the numbers change and you should always confirm the current one.

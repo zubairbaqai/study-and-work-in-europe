@@ -30,7 +30,7 @@ Most DAAD applications ask for a **tabular CV** — often in Europass form — a
 
 The **Deutschlandstipendium** is a merit-based scholarship awarded through individual universities, open to students of any nationality enrolled at a participating German university. It is half-funded by private sponsors and half by the federal government.
 
-As of 2024/2025 it is **around €300 per month**, and it is awarded for at least two semesters and can be extended — but verify the current amount and conditions, because they can change. It is not income-dependent and is based on achievement and potential. You apply at your own university, not centrally, so check your university's website for its application window.
+For the 2026/27 academic year it is **€300 per month**, and it is awarded for at least two semesters and can be extended — but verify the current amount and conditions, because they can change. It is not income-dependent and is based on achievement and potential. You apply at your own university, not centrally, so check your university's website for its application window.
 
 - Official information: https://www.deutschlandstipendium.de
 
