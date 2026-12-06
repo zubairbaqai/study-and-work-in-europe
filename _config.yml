@@ -19,7 +19,7 @@ relative_links:
   enabled: true
   collections: false
 titles_from_headings:
-  strip_title: true
+  strip_title: false
 exclude:
   - LICENSE
   - .gitignore
