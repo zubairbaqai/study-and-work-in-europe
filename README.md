@@ -83,6 +83,7 @@ Admissions committees, scholarship panels, and employers all read documents — 
 - **A Europass CV when Europe expects it.** Italy and most scholarship applications want the EU standard format. The [free Europass converter](https://www.prezumi.com/tools/europass-converter) turns a resume you have into a Europass-styled CV.
 - **Worked examples, if you're starting cold.** Most students arriving in Europe have never written an education-led CV. See [student CV examples](https://www.prezumi.com/blog/student-cv-examples) and, if you have little or no work history yet, [how to write a first CV with no experience](https://www.prezumi.com/blog/first-job-cv-no-experience).
 - **The right format per country** — see [German & Italian CV norms](job-hunt/application-cv-by-country.md).
+- **A cover letter or motivation letter that gets read.** Most European applications ask for one next to the CV. The [Cover Letter & Motivation Letter Guide](https://sites.google.com/prezumi.com/cover-letter-guide) walks through the structure for a job, a university programme or a career change, with a checklist before you send.
 
 ---
 

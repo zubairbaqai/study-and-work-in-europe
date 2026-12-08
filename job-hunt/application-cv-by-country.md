@@ -51,7 +51,7 @@ Applying to study is different from applying for a job, and the CV shifts with i
 - **Lead with education.** For a Master's or scholarship application, your degree, grades, thesis topic, and relevant coursework belong near the top, above work experience.
 - **Show research and projects.** Academic admissions and scholarships care about research experience, publications, conference participation, relevant projects, and lab or fieldwork. List them with specifics.
 - **Europass is often expected.** DAAD applications, Erasmus+, and Italian "right to study" scholarships frequently accept or prefer Europass because it standardises comparison. Check each program's instructions.
-- **Pair it with a motivation letter.** Scholarship and admission committees read the motivation letter closely. Tailor it to the program and name concrete reasons you fit it.
+- **Pair it with a motivation letter.** Scholarship and admission committees read the motivation letter closely. Tailor it to the program and name concrete reasons you fit it. A step-by-step structure is in this [motivation letter guide](https://sites.google.com/prezumi.com/cover-letter-guide/motivation-letters-for-universities).
 
 ## Which to use when
 
